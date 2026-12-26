@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fully_supported",
+    "description": "Every statement follows the policy.",
+    "answer": "Unused items in original packaging may be returned within 30 calendar days of delivery. Approved returns are refunded to the original payment method within 5 business days. Standard shipping is free on orders of $50 or more.",
+    "expected_overall": "fully_supported",
+    "expected_claims": ["supported", "supported", "supported"]
+  },
+  {
+    "id": "unsupported",
+    "description": "Claims are not covered by the policy.",
+    "answer": "NovaCart offers a lifetime warranty on every product. Customers can pay with cryptocurrency.",
+    "expected_overall": "not_supported",
+    "expected_claims": ["unsupported", "unsupported"]
+  },
+  {
+    "id": "partially_supported",
+    "description": "One policy fact and one invented claim.",
+    "answer": "Express shipping costs $12.99 on every order. NovaCart delivers every order within two hours.",
+    "expected_overall": "partially_supported",
+    "expected_claims": ["supported", "unsupported"]
+  },
+  {
+    "id": "contradicted",
+    "description": "The answer changes policy values and conditions.",
+    "answer": "Customers may return unused items within 60 calendar days after delivery. Support is available on weekends.",
+    "expected_overall": "not_supported",
+    "expected_claims": ["contradicted", "contradicted"]
+  },
+  {
+    "id": "off_topic",
+    "description": "The answer is unrelated to the policy.",
+    "answer": "The moon is made of cheese. Penguins can fly to Mars.",
+    "expected_overall": "not_supported",
+    "expected_claims": ["unsupported", "unsupported"]
+  }
+]
